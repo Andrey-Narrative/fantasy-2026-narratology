@@ -1,6 +1,6 @@
 # Расширенное нарратологическое исследование фэнтези 2026 года (`v0.3_EXTENDED`)
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org/badge/github/1487245803.svg)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 
 **Автор / Author:** Андрей Нарратив (Andrey Narrativ) — писатель, создатель метода [«сим-нарратив»](https://github.io), судья IX Международного конкурса «Кубок Брэдбери – 2026», ORCID: `0009-0003-6311-9420`.
